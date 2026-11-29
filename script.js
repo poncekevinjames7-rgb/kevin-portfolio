@@ -1,8 +1,8 @@
 
-// ==============================
+// ========================================
 // KEVIN JAMES PONCE PORTFOLIO
-// JavaScript Functionality
-// ==============================
+// Premium Portfolio JavaScript
+// ========================================
 
 document.addEventListener("DOMContentLoaded", () => {
 
@@ -11,57 +11,96 @@ document.addEventListener("DOMContentLoaded", () => {
     const navbar = document.querySelector(".navbar");
     const navLinks = document.querySelector(".nav-links");
 
-    const menuButton = document.createElement("button");
+    if (navbar && navLinks) {
 
-    menuButton.className = "menu-toggle";
-    menuButton.innerHTML = "☰";
-    menuButton.setAttribute("aria-label", "Toggle navigation");
-    menuButton.setAttribute("aria-expanded", "false");
+        let menuButton = navbar.querySelector(".menu-toggle");
 
-    navbar.insertBefore(menuButton, navLinks);
+        // Prevent duplicate menu buttons
+        if (!menuButton) {
+            menuButton = document.createElement("button");
 
-    menuButton.addEventListener("click", () => {
-        const isOpen = navLinks.classList.toggle("mobile-open");
+            menuButton.className = "menu-toggle";
+            menuButton.type = "button";
+            menuButton.innerHTML = "☰";
+            menuButton.setAttribute("aria-label", "Toggle navigation");
+            menuButton.setAttribute("aria-expanded", "false");
 
-        menuButton.innerHTML = isOpen ? "✕" : "☰";
-        menuButton.setAttribute("aria-expanded", String(isOpen));
-    });
+            navbar.insertBefore(menuButton, navLinks);
+        }
 
-    // Close menu after clicking a link
-
-    navLinks.querySelectorAll("a").forEach(link => {
-        link.addEventListener("click", () => {
+        const closeMenu = () => {
             navLinks.classList.remove("mobile-open");
             menuButton.innerHTML = "☰";
             menuButton.setAttribute("aria-expanded", "false");
+        };
+
+        menuButton.addEventListener("click", () => {
+            const isOpen = navLinks.classList.toggle("mobile-open");
+
+            menuButton.innerHTML = isOpen ? "✕" : "☰";
+            menuButton.setAttribute("aria-expanded", String(isOpen));
         });
-    });
+
+        // Close menu after selecting a link
+        navLinks.querySelectorAll("a").forEach(link => {
+            link.addEventListener("click", closeMenu);
+        });
+
+        // Close menu using Escape key
+        document.addEventListener("keydown", event => {
+            if (event.key === "Escape") {
+                closeMenu();
+            }
+        });
+
+        // Close menu when returning to desktop layout
+        window.addEventListener("resize", () => {
+            if (window.innerWidth > 768) {
+                closeMenu();
+            }
+        });
+    }
 
 
     // 2. SCROLL REVEAL ANIMATION
 
     const revealElements = document.querySelectorAll(
-        ".hero-content, .hero-visual, .section, .project-card, .skill-card"
+        ".hero-content, .hero-visual, .section, .project-card, .skill-card, .experience-card, .detail-card"
     );
 
-    revealElements.forEach(element => {
-        element.classList.add("reveal");
-    });
+    if ("IntersectionObserver" in window) {
 
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add("visible");
-                observer.unobserve(entry.target);
-            }
+        revealElements.forEach(element => {
+            element.classList.add("reveal");
         });
-    }, {
-        threshold: 0.12
-    });
 
-    revealElements.forEach(element => {
-        observer.observe(element);
-    });
+        const revealObserver = new IntersectionObserver(entries => {
+
+            entries.forEach(entry => {
+
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("visible");
+                    revealObserver.unobserve(entry.target);
+                }
+
+            });
+
+        }, {
+            threshold: 0.12
+        });
+
+        revealElements.forEach(element => {
+            revealObserver.observe(element);
+        });
+
+    } else {
+
+        // Fallback for older browsers
+        revealElements.forEach(element => {
+            element.classList.add("visible");
+        });
+
+    }
 
 
     // 3. ACTIVE NAVIGATION HIGHLIGHT
@@ -69,37 +108,69 @@ document.addEventListener("DOMContentLoaded", () => {
     const sections = document.querySelectorAll("main section[id]");
     const links = document.querySelectorAll(".nav-links a");
 
-    const sectionObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                links.forEach(link => {
-                    link.classList.toggle(
-                        "active",
-                        link.getAttribute("href") === "#" + entry.target.id
-                    );
-                });
-            }
-        });
-    }, {
-        threshold: 0.3
-    });
+    if ("IntersectionObserver" in window) {
 
-    sections.forEach(section => {
-        sectionObserver.observe(section);
-    });
+        const sectionObserver = new IntersectionObserver(entries => {
+
+            entries.forEach(entry => {
+
+                if (entry.isIntersecting) {
+
+                    links.forEach(link => {
+
+                        const isActive =
+                            link.getAttribute("href") === "#" + entry.target.id;
+
+                        link.classList.toggle("active", isActive);
+
+                    });
+
+                }
+
+            });
+
+        }, {
+            rootMargin: "-20% 0px -60% 0px",
+            threshold: 0
+        });
+
+        sections.forEach(section => {
+            sectionObserver.observe(section);
+        });
+
+    }
 
 
     // 4. DYNAMIC FOOTER YEAR
 
-    const footerText = document.querySelector("footer p");
+    const currentYear = document.getElementById("current-year");
 
-    if (footerText) {
-        footerText.textContent =
-            `© ${new Date().getFullYear()} Kevin James Ponce. All rights reserved.`;
+    if (currentYear) {
+
+        currentYear.textContent = new Date().getFullYear();
+
+    } else {
+
+        const footerText = document.querySelector("footer p");
+
+        if (footerText) {
+            footerText.textContent =
+                `© ${new Date().getFullYear()} Kevin James Ponce. All rights reserved.`;
+        }
+
     }
+
 
     // 5. CONSOLE MESSAGE
 
-    console.log("Kevin Ponce Portfolio is running successfully!");
+    console.log(
+        "%cKevin Ponce Portfolio",
+        "color: #38bdf8; font-size: 18px; font-weight: bold;"
+    );
+
+    console.log(
+        "%cPortfolio loaded successfully!",
+        "color: #94a3b8; font-size: 12px;"
+    );
 
 });
