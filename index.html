@@ -1,354 +1,215 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Kevin James Ponce - Web Developer Portfolio">
-    <title>Kevin James Ponce | Web Developer</title>
+    <meta name="description" content="Kevin James Ponce is an IT graduate with experience in ISP and NOC operations, network support, and responsive web development.">
+    <meta name="theme-color" content="#080d18">
+    <meta property="og:title" content="Kevin James Ponce | Web Developer & IT Support">
+    <meta property="og:description" content="Explore the portfolio, technical skills, experience, and projects of Kevin James Ponce.">
+    <meta property="og:type" content="website">
+    <title>Kevin James Ponce | Web Developer & IT Support</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
 
     <header class="header">
-        <nav class="navbar">
-            <a href="#" class="logo">KJP<span>.</span></a>
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="#home" class="logo" aria-label="Kevin James Ponce home">KJP<span>.</span></a>
 
-            <ul class="nav-links">
+            <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="nav-links" id="primary-navigation">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
 
-            <a href="#contact" class="nav-btn">Hire Me</a>
+            <a href="#contact" class="nav-btn">Let's Talk <span aria-hidden="true">↗</span></a>
         </nav>
     </header>
 
-    <main>
+    <main id="main-content">
         <section class="hero" id="home">
-            <div class="hero-content">
-                <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
-
+            <div class="hero-content reveal">
+                <p class="eyebrow"><span class="status-dot"></span> IT PROFESSIONAL · WEB DEVELOPER</p>
                 <h1>Hi, I'm <span>Kevin James Ponce.</span></h1>
-
-                <h2>Web Developer</h2>
-
+                <h2>Web Developer <span class="ampersand">&</span> IT Support</h2>
                 <p class="hero-description">
-                    I build modern, responsive, and user-friendly
-                    websites that bring ideas to life.
+                    I’m an Information Technology graduate with hands-on experience in ISP and Network Operations Center (NOC) operations. I build practical web solutions and help keep networks and systems running reliably.
                 </p>
-
                 <div class="hero-buttons">
-                    <a href="#projects" class="primary-btn">
-                        View My Work
-                    </a>
-
-                    <a href="#contact" class="secondary-btn">
-                        Contact Me
-                    </a>
+                    <a href="#projects" class="primary-btn">Explore My Work <span aria-hidden="true">↗</span></a>
+                    <a href="Kevin_James_Ponce.pdf" class="secondary-btn" download>Download Resume <span aria-hidden="true">↓</span></a>
+                </div>
+                <div class="hero-meta">
+                    <span><strong>2025</strong> IT Graduate</span>
+                    <span class="meta-divider"></span>
+                    <span><strong>2024–Present</strong> ISP / NOC Operations</span>
                 </div>
             </div>
 
-           
-<div class="hero-visual">
-    <div class="profile-image-wrapper">
-        <img
-            src="profile.jpg"
-            alt="Kevin James Ponce - Web Developer"
-            class="profile-image"
-        >
-
-        <div class="profile-label">
-            <span>KEVIN JAMES PONCE</span>
-            <p>WEB DEVELOPER</p>
-        </div>
-    </div>
-</div>
-
+            <div class="hero-visual reveal">
+                <div class="profile-image-wrapper">
+                    <div class="image-glow"></div>
+                    <img src="profile.jpg" alt="Portrait of Kevin James Ponce" class="profile-image" fetchpriority="high">
+                    <div class="profile-label">
+                        <span>KEVIN JAMES PONCE</span>
+                        <p>IT PROFESSIONAL</p>
+                    </div>
+                </div>
+                <div class="floating-card floating-card-top"><span class="floating-icon">⌘</span><span><strong>Web Development</strong><small>Responsive interfaces</small></span></div>
+                <div class="floating-card floating-card-bottom"><span class="floating-icon">⌁</span><span><strong>Network Operations</strong><small>ISP · NOC · Technical Support</small></span></div>
+            </div>
         </section>
 
-        
-<section class="about section" id="about">
+        <section class="quick-facts" aria-label="Professional highlights">
+            <div class="fact"><strong>2+ Years</strong><span>ISP / NOC experience</span></div>
+            <div class="fact"><strong>2025</strong><span>IT graduate</span></div>
+            <div class="fact"><strong>Web + Network</strong><span>Cross-functional skills</span></div>
+            <div class="fact"><strong>Project-focused</strong><span>Practical IT solutions</span></div>
+        </section>
 
-    <p class="eyebrow">GET TO KNOW ME</p>
-
-    <h2>About <span>Me</span></h2>
-
-    <div class="about-content">
-
-        <div class="about-text">
-            <h3>IT Professional & Aspiring Web Developer</h3>
-
-            <p>
-                I'm Kevin James Ponce, an Information Technology
-                graduate with practical experience in ISP and
-                Network Operations Center (NOC) environments.
-            </p>
-
-            <p>
-                My technical background includes network
-                troubleshooting, system monitoring, and
-                developing web-based tools to simplify
-                technical workflows.
-            </p>
-
-            <p>
-                I'm passionate about web development and
-                continuously learning new technologies to
-                create functional, responsive, and
-                user-friendly applications.
-            </p>
-
-            <a href="#contact" class="primary-btn">
-                Let's Work Together
-            </a>
-        </div>
-
-        <div class="about-details">
-
-            <div class="detail-card">
-                <span>01</span>
-                <h4>Education</h4>
-                <p>Information Technology Graduate</p>
+        <section class="about section" id="about">
+            <div class="section-heading">
+                <p class="eyebrow">GET TO KNOW ME</p>
+                <h2>About <span>Me</span></h2>
             </div>
-
-            <div class="detail-card">
-                <span>02</span>
-                <h4>Technical Background</h4>
-                <p>ISP Operations & Network Support</p>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Connecting technology with practical solutions.</h3>
+                    <p>
+                        I'm Kevin James Ponce, an Information Technology graduate from Bohol Island State University. I currently work with JFTECH IT SOLUTIONS, where my experience is focused on ISP operations, network monitoring, and technical support.
+                    </p>
+                    <p>
+                        Alongside my network operations work, I develop web-based tools and dashboards that help organize information and simplify technical workflows. I enjoy solving problems, learning new technologies, and building useful systems.
+                    </p>
+                    <p>
+                        My career interests include both Web Development and IT Support, where I can combine development skills with real-world technical experience.
+                    </p>
+                    <a href="#contact" class="text-link">Let's connect <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="about-details">
+                    <article class="detail-card"><span class="detail-number">01</span><div><h4>Education</h4><p>Bachelor's degree in Information Technology · Bohol Island State University</p></div></article>
+                    <article class="detail-card"><span class="detail-number">02</span><div><h4>Current Field</h4><p>ISP Operations, Network Monitoring & Technical Support</p></div></article>
+                    <article class="detail-card"><span class="detail-number">03</span><div><h4>Career Focus</h4><p>Web Development & IT Support</p></div></article>
+                </div>
             </div>
+        </section>
 
-            <div class="detail-card">
-                <span>03</span>
-                <h4>Career Focus</h4>
-                <p>Web Development & Software Solutions</p>
+        <section class="skills section" id="skills">
+            <div class="section-heading">
+                <p class="eyebrow">WHAT I WORK WITH</p>
+                <h2>Technical <span>Skills</span></h2>
+                <p class="section-intro">A practical mix of web development, networking, and IT support skills gained through projects and hands-on ISP operations.</p>
             </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-       
-<section class="skills section" id="skills">
-
-    <p class="eyebrow">MY TECHNICAL EXPERTISE</p>
-    <h2>Technical <span>Skills</span></h2>
-
-    <p class="skills-intro">
-        My technical background combines web development,
-        networking, and practical IT support experience.
-    </p>
-
-    <div class="skills-grid">
-
-        <div class="skill-card">
-            <h3>Frontend Development</h3>
-            <p>HTML5, CSS3, JavaScript</p>
-        </div>
-
-        <div class="skill-card">
-            <h3>Backend Development</h3>
-            <p>Python, Flask, SQLite</p>
-        </div>
-
-        <div class="skill-card">
-            <h3>Network Administration</h3>
-            <p>MikroTik, ISP Operations, Networking</p>
-        </div>
-
-        <div class="skill-card">
-            <h3>Network Monitoring</h3>
-            <p>OLT, ONU, Fiber Troubleshooting</p>
-        </div>
-
-        <div class="skill-card">
-            <h3>IT Technical Support</h3>
-            <p>System Troubleshooting, Technical Support</p>
-        </div>
-
-        <div class="skill-card">
-            <h3>Development Tools</h3>
-            <p>Visual Studio Code, Git (Learning)</p>
-        </div>
-
-    </div>
-
-</section>
-
-
-<section class="experience section" id="experience">
-
-    <p class="eyebrow">MY PROFESSIONAL BACKGROUND</p>
-
-    <h2>Work <span>Experience</span></h2>
-
-    <div class="experience-card">
-
-        <div class="experience-header">
-            <div>
-                <h3>ISP / NOC Technical Operations</h3>
-                <p class="company-name">
-                    JFTECH IT SOLUTIONS
-                </p>
-                <p class="experience-duration">
-    2 Years of ISP / NOC Experience
-</p>
+            <div class="skills-grid">
+                <article class="skill-card"><div class="skill-icon">&lt;/&gt;</div><h3>Frontend Development</h3><p>HTML5 · CSS3 · JavaScript</p></article>
+                <article class="skill-card"><div class="skill-icon">{ }</div><h3>Backend Development</h3><p>Python · Flask · SQLite</p></article>
+                <article class="skill-card"><div class="skill-icon">⌁</div><h3>Network Administration</h3><p>MikroTik · ISP Operations · Networking</p></article>
+                <article class="skill-card"><div class="skill-icon">◉</div><h3>Fiber & OLT Support</h3><p>OLT / ONU Monitoring · Fiber Troubleshooting · Optical Loss</p></article>
+                <article class="skill-card"><div class="skill-icon">⚙</div><h3>IT Technical Support</h3><p>System Troubleshooting · Connectivity Support</p></article>
+                <article class="skill-card"><div class="skill-icon">⌘</div><h3>Development Tools</h3><p>Visual Studio Code · Git · GitHub</p></article>
             </div>
+        </section>
 
-           <span class="experience-badge">
-    2 Years Experience
-</span>
-        </div>
-
-        <p class="experience-description">
-            Involved in internet service provider operations,
-            network monitoring, technical troubleshooting,
-            and subscriber connectivity support.
-        </p>
-
-        <ul class="experience-list">
-            <li>
-                Monitor and troubleshoot network connectivity
-                and service interruptions.
-            </li>
-
-            <li>
-                Assist in MikroTik network administration
-                and ISP operations.
-            </li>
-
-            <li>
-                Perform OLT and ONU monitoring and
-                troubleshooting.
-            </li>
-
-            <li>
-                Assist in fiber optic troubleshooting
-                and optical signal loss investigation.
-            </li>
-
-            <li>
-                Develop web-based tools and dashboards
-                to improve technical workflows.
-            </li>
-        </ul>
-
-    </div>
-
-</section>
-
+        <section class="experience section" id="experience">
+            <div class="section-heading">
+                <p class="eyebrow">MY PROFESSIONAL BACKGROUND</p>
+                <h2>Work <span>Experience</span></h2>
+            </div>
+            <article class="experience-card">
+                <div class="experience-header">
+                    <div><p class="experience-kicker">2024 — PRESENT</p><h3>ISP / NOC Operations</h3><p class="company-name">JFTECH IT SOLUTIONS</p></div>
+                    <span class="experience-badge"><span class="status-dot"></span> Current Role</span>
+                </div>
+                <p class="experience-description">Supporting internet service provider operations through network monitoring, connectivity troubleshooting, subscriber support, and the development of internal tools.</p>
+                <div class="experience-columns">
+                    <div><h4>Network & Technical Operations</h4><ul class="experience-list">
+                        <li>Monitor network connectivity and investigate service interruptions.</li>
+                        <li>Assist with MikroTik network administration and ISP operations.</li>
+                        <li>Monitor OLT / ONU information and troubleshoot access network issues.</li>
+                        <li>Assist with fiber optic troubleshooting and optical signal-loss investigation.</li>
+                        <li>Provide technical support for subscriber connectivity concerns.</li>
+                    </ul></div>
+                    <div><h4>Tools & Process Improvement</h4><ul class="experience-list">
+                        <li>Develop web-based tools and dashboards for technical workflows.</li>
+                        <li>Work with Python, Flask, and SQLite for internal application development.</li>
+                        <li>Organize client and network information to support troubleshooting tasks.</li>
+                    </ul></div>
+                </div>
+            </article>
+        </section>
 
         <section class="projects section" id="projects">
-            <p class="eyebrow">MY RECENT WORK</p>
-            <h2>Featured <span>Projects</span></h2>
-
-           
-<div class="project-grid">
-
-    <article class="project-card">
-        <div class="project-number">01 / WEB APPLICATION</div>
-        <h3>JFTECH Auto Client Finder</h3>
-
-        <p>
-            A web-based ISP client management system
-            designed to simplify subscriber searching,
-            PPPoE lookup, and OLT information tracking.
-        </p>
-
-        <div class="project-tags">
-            <span>Python</span>
-            <span>Flask</span>
-            <span>SQLite</span>
-        </div>
-
-        <div class="project-status">In Development</div>
-    </article>
-
-    <article class="project-card">
-        <div class="project-number">02 / NETWORK MANAGEMENT</div>
-        <h3>OLT / ONU Monitoring Dashboard</h3>
-
-        <p>
-            A monitoring dashboard concept for managing
-            OLT synchronization, ONU records, and
-            network monitoring information.
-        </p>
-
-        <div class="project-tags">
-            <span>Python</span>
-            <span>Flask</span>
-            <span>SQLite</span>
-        </div>
-
-        <div class="project-status">In Development</div>
-    </article>
-
-    <article class="project-card">
-        <div class="project-number">03 / FRONTEND DEVELOPMENT</div>
-        <h3>Personal Portfolio</h3>
-
-        <p>
-            A responsive personal portfolio built to
-            showcase my technical skills, background,
-            and web development projects.
-        </p>
-
-        <div class="project-tags">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-        </div>
-
-        <div class="project-status">Building</div>
-    </article>
-
-</div>
-
+            <div class="section-heading">
+                <p class="eyebrow">SELECTED WORK</p>
+                <h2>Featured <span>Projects</span></h2>
+                <p class="section-intro">A selection of projects connected to web development and ISP / network operations. Development status is shown honestly.</p>
+            </div>
+            <div class="project-grid">
+                <article class="project-card">
+                    <div class="project-topline"><span class="project-number">01</span><span class="project-type">WEB APPLICATION</span></div>
+                    <div class="project-symbol">⌕</div>
+                    <h3>JFTECH Auto Client Finder</h3>
+                    <p>A web-based ISP client lookup tool designed to make subscriber searching easier, including PPPoE lookup and related OLT information tracking.</p>
+                    <div class="project-tags"><span>Python</span><span>Flask</span><span>SQLite</span></div>
+                    <span class="project-status status-progress">In Development</span>
+                </article>
+                <article class="project-card">
+                    <div class="project-topline"><span class="project-number">02</span><span class="project-type">NETWORK MANAGEMENT</span></div>
+                    <div class="project-symbol">◉</div>
+                    <h3>OLT / ONU Monitoring Dashboard</h3>
+                    <p>A dashboard project for organizing OLT synchronization status and ONU records to support network operations and troubleshooting.</p>
+                    <div class="project-tags"><span>Python</span><span>Flask</span><span>SQLite</span></div>
+                    <span class="project-status status-progress">In Development</span>
+                </article>
+                <article class="project-card">
+                    <div class="project-topline"><span class="project-number">03</span><span class="project-type">FRONTEND DEVELOPMENT</span></div>
+                    <div class="project-symbol">&lt;/&gt;</div>
+                    <h3>Personal Portfolio Website</h3>
+                    <p>A responsive portfolio website built to present my professional background, technical skills, and selected development work.</p>
+                    <div class="project-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+                    <span class="project-status status-building">Active Project</span>
+                </article>
+            </div>
         </section>
 
-      
-<section class="contact section" id="contact">
-    <p class="eyebrow">LET'S CONNECT</p>
+        <section class="education section" id="education">
+            <div class="section-heading">
+                <p class="eyebrow">ACADEMIC BACKGROUND</p>
+                <h2>Education & <span>Development</span></h2>
+            </div>
+            <article class="education-card">
+                <div class="education-mark">BS</div>
+                <div><p class="experience-kicker">GRADUATED · 2025</p><h3>Bachelor of Science in Information Technology</h3><p class="company-name">BOHOL ISLAND STATE UNIVERSITY</p><p class="education-description">Built an academic foundation in information technology, with continued practical learning through web development and ISP / NOC operations.</p></div>
+            </article>
+        </section>
 
-    <h2>Have a project in <span>mind?</span></h2>
-
-    <p>
-        I'm open to web development opportunities,
-        freelance projects, and collaborations.
-    </p>
-
-    <a href="mailto:poncekevinjames7@gmail.com"
-       class="primary-btn">
-        Email Me
-    </a>
-
-    <div class="social-links">
-        <a href="mailto:poncekevinjames7@gmail.com">
-            Email
-        </a>
-
-        <a href="#" aria-disabled="true">
-            GitHub (Coming Soon)
-        </a>
-
-        <a href="#" aria-disabled="true">
-            LinkedIn (Coming Soon)
-        </a>
-    </div>
-</section>
-
+        <section class="contact section" id="contact">
+            <p class="eyebrow">HAVE AN OPPORTUNITY?</p>
+            <h2>Let's build something <span>useful.</span></h2>
+            <p>I'm open to opportunities in Web Development and IT Support, as well as relevant projects and professional collaborations.</p>
+            <a href="mailto:poncekevinjames7@gmail.com?subject=Portfolio%20Inquiry" class="primary-btn">Get in Touch <span aria-hidden="true">↗</span></a>
+            <div class="social-links">
+                <a href="mailto:poncekevinjames7@gmail.com">Email <span aria-hidden="true">↗</span></a>
+                <a href="https://github.com/poncekevinjames7-rgb" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            </div>
+            <p class="contact-email">poncekevinjames7@gmail.com</p>
+        </section>
     </main>
 
-    <footer>
-        <p>© 2026 Kevin James Ponce. All rights reserved.</p>
-    </footer>
-
+    <footer><p>© 2026 Kevin James Ponce. All rights reserved.</p><a href="#home">Back to top ↑</a></footer>
     <script src="script.js"></script>
 </body>
 </html>
